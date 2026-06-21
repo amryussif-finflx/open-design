@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "finflx-vas-wl-design-context-mqnpf6sg",
+  "title": "FinFlx VAS WL — Design Context",
+  "version": "0.1.0",
+  "description": "Patterns are only recorded here after they have been used in 2 or more confirmed screens. Premature abstraction is a defect.",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}

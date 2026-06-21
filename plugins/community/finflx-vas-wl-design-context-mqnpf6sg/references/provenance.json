@@ -1,0 +1,47 @@
+{
+  "candidateId": "b99b49e2-c646-4868-8723-3dba1e920f35",
+  "projectId": "ff-vas-employer-intake-v10-lab",
+  "runId": "1c835d3e-c0f7-4716-9692-887d078d5e2e",
+  "conversationId": "ab3ca2af-ebb2-4372-967c-0118ed8cce94",
+  "provenance": {
+    "summary": "Detected from source/DESIGN-CONTEXT.md, source/SKILL---Design-Director.md, source/SKILL---Design-Reviewer.md, source/SKILL---Product-IA-Designer.md, PROJECT-CONTEXT.md after a successful run.",
+    "detectedAt": 1782038384557
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "source/DESIGN-CONTEXT.md",
+      "label": "source/DESIGN-CONTEXT.md",
+      "size": 22362,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "source/SKILL---Design-Director.md",
+      "label": "source/SKILL---Design-Director.md",
+      "size": 18560,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "source/SKILL---Design-Reviewer.md",
+      "label": "source/SKILL---Design-Reviewer.md",
+      "size": 12809,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "source/SKILL---Product-IA-Designer.md",
+      "label": "source/SKILL---Product-IA-Designer.md",
+      "size": 13506,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "PROJECT-CONTEXT.md",
+      "label": "PROJECT-CONTEXT.md",
+      "size": 2481,
+      "copied": true
+    }
+  ]
+}
